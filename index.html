@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Khairunisa Sekarwani</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-grid">
+        <header class="left-column">
+            <div class="header-content">
+                <h1>Khairunisa Sekarwani</h1>
+                <nav class="navbar">
+                    <ul class="nav-links">
+                        <li><a href="index.html" class="active">Beranda</a></li>
+                        <li><a href="artikel.php">Artikel</a></li>
+                        <li><a href="portfolio.php">Portfolio</a></li>
+                        <li><a href="#pendidikan">Pendidikan</a></li>
+                        <li><a href="#pengalaman">Pengalaman</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+
+                    </ul>
+                </nav>
+                
+            </div>
+        </header>
+
+        <main class="right-column">
+            <section id="beranda" class="content-section hero-section">
+                <div class="hero-text">
+                    <p>Saya adalah siswi SMKN 1 Bawang jurusan Rekayasa Perangkat Lunak (RPL). Saya senang mempelajari hal-hal baru tentang teknologi, coding, dan pengembangan software. Melalui bidang ini, saya ingin terus berkembang dan mengasah keterampilan untuk berkarir di dunia IT.</p>
+                </div>
+                <div class="hero-image-container">
+                    <img src="uploads/profil.jpg" alt="Foto Profil Khairunisa Sekarwani" class="hero-image">
+                </div>
+            </section>
+
+            <section id="pendidikan" class="content-section">
+                <h2>Pendidikan</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>SMK N 1 BAWANG</h3>
+                        <p>2024-Sekarang</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>SMP NEGERI 2 BAWANG</h3>
+                        <p>2021-2024</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>MI MA'ARIF PUCANG</h3>
+                        <p>2015-2021</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>TK PERWANIDA</h3>
+                        <p>2013-2014</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>PAUD MENTARI</h3>
+                        <p>2011-2012</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="pengalaman" class="content-section">
+                <h2>Pengalaman</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>PMR dan Pramuka</h3>
+                        <p>Anggota</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kontak" class="content-section">
+                <h2>Kontak</h2>
+                <p>Jangan ragu untuk menghubungi saya. Saya selalu terbuka untuk diskusi dan kesempatan baru.</p>
+                <div class="contact-links">
+                    <a href="https://www.instagram.com/gievcr" target="_blank"><i class="fab fa-instagram"></i> gievcr</a>
+                    <a href="mailto:kars0625@gmail.com"><i class="fas fa-envelope"></i> kars0625@gmail.com</a>
+                    <a href="tel:085728591899"><i class="fas fa-phone"></i> 085728591899</a>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Nama</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="contact-button">Kirim Pesan</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
